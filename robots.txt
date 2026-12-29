@@ -1,4 +1,9 @@
 User-agent: *
 Disallow: /portal/
 Disallow: /docs/
+
+User-agent: OAI-SearchBot
+Disallow: /portal/
+Disallow: /docs/
+
 Sitemap: https://obra360-mi1c.onrender.com/sitemap.xml
